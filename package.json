@@ -1,6 +1,6 @@
 {
   "name": "pi-alibaba-bailian",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi provider extension for Alibaba Cloud Model Studio (Bailian/DashScope) API keys",
   "homepage": "https://github.com/WangTingYeYe/pi-alibaba-bailian#readme",
   "repository": {

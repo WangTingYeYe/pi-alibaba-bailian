@@ -2,24 +2,22 @@
 
 通过阿里云百炼（Model Studio / DashScope）的 **API Key** 在 [Pi](https://github.com/earendil-works/pi) 中直接使用千问及百炼托管的文本模型。Provider ID 为 `bailian`，使用 OpenAI Chat Completions 兼容接口。
 
+[GitHub 源码 / Source](https://github.com/WangTingYeYe/pi-alibaba-bailian) · [问题反馈 / Issues](https://github.com/WangTingYeYe/pi-alibaba-bailian/issues)
+
 ## 快速开始
 
 要求 Node.js 22.19+ 与 Pi 0.84.2+。
 
 ```bash
+pi install npm:pi-alibaba-bailian
 export DASHSCOPE_API_KEY="sk-..."
-
-# 在本仓库直接试用
-pi -e .
-
-# 或安装本地包
-pi install /absolute/path/to/pi-alibaba-bailian
+pi
 ```
 
 启动 Pi 后运行 `/model`，选择 `bailian/qwen3.8-max`、`bailian/qwen3.7-plus`、`bailian/qwen3-coder-plus` 等模型。也可以查看模型：
 
 ```bash
-pi -e . --list-models bailian
+pi --list-models bailian
 ```
 
 插件只读取 `DASHSCOPE_API_KEY` 环境变量，不会保存或输出 API Key。
@@ -83,11 +81,13 @@ export DASHSCOPE_BASE_URL="https://WORKSPACE_ID.cn-beijing.maas.aliyuncs.com"
 ```bash
 npm install
 npm run check
+# 在仓库根目录运行，从源码试用
+pi -e .
 ```
 
 ## English
 
-Pi provider extension for Alibaba Cloud Model Studio (Bailian/DashScope) API-key access. Set `DASHSCOPE_API_KEY`, run `pi -e .`, and select a `bailian/...` model. Model discovery is dynamic and filtered to agent-capable Chat Completions models. API keys are region-specific.
+Pi provider extension for Alibaba Cloud Model Studio (Bailian/DashScope) API-key access. Run `pi install npm:pi-alibaba-bailian`, set `DASHSCOPE_API_KEY`, and select a `bailian/...` model in Pi. Model discovery is dynamic and filtered to agent-capable Chat Completions models. API keys are region-specific.
 
 ## License
 
