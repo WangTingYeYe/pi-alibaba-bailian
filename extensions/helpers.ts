@@ -271,7 +271,7 @@ function inferMetadata(id: string): Metadata {
 		contextWindow = 262_144;
 	} else if (/(?:^|\/)kimi-k3/i.test(canonical)) {
 		contextWindow = 1_048_576;
-	} else if (/deepseek-v4|glm-5\.2|mimo-v2\.5/i.test(canonical)) {
+	} else if (/deepseek-v4|glm-5\.[23]|mimo-v2\.5/i.test(canonical)) {
 		contextWindow = 1_000_000;
 	} else if (/glm-(?:4\.7|5(?:\.1)?)/i.test(canonical)) {
 		contextWindow = 200_000;
